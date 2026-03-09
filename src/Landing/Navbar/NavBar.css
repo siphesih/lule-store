@@ -1,0 +1,79 @@
+:root {
+  --noir-black: #000;
+  --noir-white: #fff;
+  --noir-gray-100: #f5f5f5;
+  --noir-gray-500: #737373;
+  --noir-gray-800: #1a1a1a;
+}
+
+.noir-navbar {
+  background-color: var(--noir-white);
+  border-bottom: 1px solid var(--noir-gray-100);
+  padding: 1rem 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1040;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+.noir-navbar.scrolled {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 1px 20px rgba(0, 0, 0, 0.06);
+}
+.noir-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--noir-black);
+  text-decoration: none;
+}
+.noir-brand:hover { color: var(--noir-black); }
+.noir-nav-link {
+  color: var(--noir-gray-500);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s;
+}
+.noir-nav-link:hover { color: var(--noir-black); }
+
+.btn-noir {
+  background-color: var(--noir-black);
+  color: var(--noir-white);
+  border: none;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  padding: 0.6rem 1.5rem;
+  transition: all 0.3s;
+}
+.btn-noir:hover {
+  background-color: var(--noir-gray-800);
+  transform: translateY(-1px);
+}
+.btn-noir-outline {
+  background: transparent;
+  color: var(--noir-black);
+  border: 1px solid var(--noir-black);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  padding: 0.6rem 1.5rem;
+  transition: all 0.3s;
+}
+.btn-noir-outline:hover {
+  background-color: var(--noir-black);
+  color: var(--noir-white);
+}
+.user-badge {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--noir-gray-500);
+}
+

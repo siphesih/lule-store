@@ -40,7 +40,7 @@ const Home = () => {
 
   return (
     <>
-      <Navbar />
+      
 
       {/* HERO SECTION */}
       <section className="hero-section">

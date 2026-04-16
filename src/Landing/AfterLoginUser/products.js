@@ -143,60 +143,7 @@ export default function App() {
 
   return (
     <div>
-      {/* NAVBAR */}
-      <nav className={`noir-navbar ${scrolled ? "scrolled" : ""}`}>
-        <div className="container d-flex justify-content-between align-items-center">
-          <div className="d-none d-md-flex gap-2">
-            <a href="/" className="noir-nav-link">
-              Home
-            </a>
-            <a href="/products" className="noir-nav-link active">
-              Products
-            </a>
-            <a href="#editorial" className="noir-nav-link">
-              Editorial
-            </a>
-          </div>
-
-          <a href="/" className="noir-brand">
-            NOIR
-          </a>
-
-          <div className="d-flex align-items-center gap-3">
-            {!currentUser ? (
-              <div className="d-flex gap-2">
-                <button
-                  className="btn btn-noir"
-                  data-bs-toggle="modal"
-                  data-bs-target="#loginModal"
-                >
-                  Login
-                </button>
-                <button
-                  className="btn btn-noir-outline"
-                  data-bs-toggle="modal"
-                  data-bs-target="#signupModal"
-                >
-                  Sign Up
-                </button>
-              </div>
-            ) : (
-              <div className="d-flex align-items-center gap-3">
-                <span className="user-badge">
-                  <i className="bi bi-person-circle me-2"></i>
-                  {currentUser.name}
-                </span>
-                <button
-                  className="btn btn-noir-outline"
-                  onClick={handleLogout}
-                >
-                  Logout
-                </button>
-              </div>
-            )}
-          </div>
-        </div>
-      </nav>
+   
 
       {/* PAGE HEADER */}
       <section className="page-header">

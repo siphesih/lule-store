@@ -19,7 +19,7 @@ const SignupModal = ({ show, onClose, onSwitch, onSignUp }) => {
 
     try {
       // 🔹 Send data to your C# backend
-      const response = await fetch("https://localhost:7133/api/auth/signup", {
+      const response = await fetch("http://localhost:5000/signup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name, email, password }),

@@ -1,7 +1,10 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import "bootstrap/dist/css/bootstrap.min.css";
 
 const LoginModal = ({ show, onClose, onSwitch, onLogin }) => {
+  const navigate = useNavigate();
+
   if (!show) return null;
 
   const handleSubmit = async (e) => {
@@ -16,8 +19,7 @@ const LoginModal = ({ show, onClose, onSwitch, onLogin }) => {
     }
 
     try {
-      // 🔹 Send login request to your backend
-      const response = await fetch("https://localhost:7133/api/auth/login", {
+      const response = await fetch("http://localhost:5000/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password }),
@@ -27,8 +29,11 @@ const LoginModal = ({ show, onClose, onSwitch, onLogin }) => {
 
       if (response.ok) {
         alert("Login successful!");
-        onLogin(data.name || email.split("@")[0]); // updates the navbar
-        onClose(); // close the modal
+
+        onLogin(data.name || email.split("@")[0]);
+        onClose();
+
+        navigate("/Products"); // ✅ REDIRECT HERE
       } else {
         alert(data.message || "Invalid email or password.");
       }
